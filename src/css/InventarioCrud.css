@@ -1,0 +1,118 @@
+/* CONTENEDOR GENERAL */
+.inventario-container {
+  padding: 40px;
+  background: #f2f4f7;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* TITULO */
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* TARJETAS */
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 1px solid #e1e1e1;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* FORMULARIO GRID */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* INPUTS */
+input, select {
+  padding: 12px;
+  border: 1px solid #cfcfcf;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #4a80ff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(74, 128, 255, 0.4);
+}
+
+/* BOTONES */
+.btn-primary {
+  background: #4a80ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #3366dd;
+}
+
+.btn-danger {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-danger:hover {
+  background: #d93636;
+}
+
+/* LISTA DE PRODUCTOS */
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.product-item {
+  background: #fafafa;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #e3e3e3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.product-item h3 {
+  margin: 0 0 5px 0;
+}
+
+.text-muted {
+  color: #555;
+}
+
+.text-light {
+  color: #888;
+}
+
+.no-data {
+  color: #666;
+  font-style: italic;
+}
